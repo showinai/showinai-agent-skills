@@ -1,0 +1,22 @@
+{
+  "name": "showinai",
+  "version": "1.0.0",
+  "description": "AI search visibility, GA4 AI referral traffic, 4-engine citation gaps, Google Search Console crossover, and technical GEO readiness workflows backed by ShowInAI Hosted MCP.",
+  "author": {
+    "name": "ShowInAI",
+    "email": "support@showinai.com",
+    "url": "https://www.showinai.com"
+  },
+  "homepage": "https://www.showinai.com/features/mcp-indexnow-integrations/",
+  "privacy_policy_url": "https://www.showinai.com/privacy/",
+  "terms_of_service_url": "https://www.showinai.com/terms/",
+  "license": "MIT",
+  "mcp": "./.mcp.json",
+  "skills": [
+    "skills/ga4-ai-traffic",
+    "skills/ai-citations-and-gaps",
+    "skills/gsc-search-audit",
+    "skills/technical-geo-audit",
+    "skills/fix-page-for-citations"
+  ]
+}

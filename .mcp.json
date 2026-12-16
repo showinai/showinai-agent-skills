@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "showinai": {
+      "type": "http",
+      "url": "https://mcp.showinai.com/mcp"
+    }
+  }
+}

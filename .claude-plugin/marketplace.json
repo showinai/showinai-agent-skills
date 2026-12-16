@@ -1,0 +1,17 @@
+{
+  "name": "showinai-marketplace",
+  "version": "1.0.0",
+  "owner": {
+    "name": "ShowInAI",
+    "email": "support@showinai.com",
+    "url": "https://www.showinai.com"
+  },
+  "plugins": [
+    {
+      "name": "showinai",
+      "version": "1.0.0",
+      "description": "AI search visibility, GA4 AI referral traffic, 4-engine citation gaps, Google Search Console crossover, and technical GEO audit skills backed by ShowInAI Hosted MCP.",
+      "source": "./"
+    }
+  ]
+}

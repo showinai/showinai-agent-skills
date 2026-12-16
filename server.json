@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.showinai/showinai",
+  "title": "ShowInAI — AI Search Visibility & GEO",
+  "description": "Track 4-engine AI citations, citation gaps, GA4 AI traffic, GSC crossover, and technical GEO health.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.showinai.com/features/mcp-indexnow-integrations/",
+  "icons": [
+    {
+      "src": "https://www.showinai.com/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/showinai/showinai-agent-skills",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.showinai.com/mcp"
+    }
+  ]
+}

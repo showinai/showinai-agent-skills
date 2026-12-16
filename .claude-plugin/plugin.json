@@ -1,0 +1,24 @@
+{
+  "name": "showinai",
+  "version": "1.0.0",
+  "description": "Measure and grow AI search visibility across ChatGPT, Perplexity, Gemini, and Google AI Overviews with GA4 AI traffic, citation gaps, Search Console crossover, and technical GEO readiness.",
+  "author": {
+    "name": "ShowInAI",
+    "email": "support@showinai.com",
+    "url": "https://www.showinai.com"
+  },
+  "homepage": "https://www.showinai.com/features/mcp-indexnow-integrations/",
+  "repository": "https://github.com/showinai/showinai-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "geo",
+    "ai-search",
+    "seo",
+    "ga4",
+    "gsc",
+    "citations",
+    "llms-txt",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json"
+}

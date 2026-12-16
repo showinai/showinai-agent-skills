@@ -1,0 +1,12 @@
+{
+  "name": "showinai-plugins",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "showinai",
+      "version": "1.0.0",
+      "description": "Official ShowInAI plugin for ChatGPT, Codex, Claude, Cursor, and Antigravity: GA4 AI traffic, 4-engine citation gaps, GSC crossover, and deterministic on-page GEO fixes.",
+      "path": "./"
+    }
+  ]
+}
