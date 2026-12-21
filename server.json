@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.showinai/showinai",
-  "title": "ShowInAI — AI Search Visibility & GEO",
-  "description": "Track 4-engine AI citations, citation gaps, GA4 AI traffic, GSC crossover, and technical GEO health.",
+  "title": "ShowInAI — AI SEO, GEO Visibility & Social Media MCP Server",
+  "description": "Hosted SEO & Social Media MCP server: track 4-engine AI search visibility (ChatGPT, Perplexity, Gemini, Google AIO), GA4 AI traffic, llms.txt & technical GEO audits, and auto post across 28+ channels.",
   "version": "1.0.0",
   "websiteUrl": "https://www.showinai.com/features/mcp-indexnow-integrations/",
   "icons": [

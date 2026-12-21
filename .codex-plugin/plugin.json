@@ -1,7 +1,7 @@
 {
   "name": "showinai",
   "version": "1.0.0",
-  "description": "AI search visibility, GA4 AI referral traffic, 4-engine citation gaps, Google Search Console crossover, and technical GEO readiness workflows backed by ShowInAI Hosted MCP.",
+  "description": "Hosted AI SEO, GEO visibility & Social Media MCP server: track 4-engine AI citations, GA4 AI traffic, GSC crossover, llms.txt readiness, and auto post to 28+ platforms.",
   "author": {
     "name": "ShowInAI",
     "email": "support@showinai.com",
@@ -17,6 +17,7 @@
     "skills/ai-citations-and-gaps",
     "skills/gsc-search-audit",
     "skills/technical-geo-audit",
-    "skills/fix-page-for-citations"
+    "skills/fix-page-for-citations",
+    "skills/generate-and-publish-geo-content"
   ]
 }

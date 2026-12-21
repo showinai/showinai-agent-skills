@@ -5,7 +5,7 @@
     {
       "name": "showinai",
       "version": "1.0.0",
-      "description": "Official ShowInAI plugin for ChatGPT, Codex, Claude, Cursor, and Antigravity: GA4 AI traffic, 4-engine citation gaps, GSC crossover, and deterministic on-page GEO fixes.",
+      "description": "Official ShowInAI SEO & Social Media MCP plugin for ChatGPT, Codex, Claude, Cursor, and Antigravity: AI search visibility, GA4 AI traffic, citation gaps, llms.txt GEO fixes, and 28+ platform auto-posting.",
       "path": "./"
     }
   ]

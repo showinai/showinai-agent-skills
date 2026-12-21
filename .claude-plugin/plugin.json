@@ -1,7 +1,7 @@
 {
   "name": "showinai",
   "version": "1.0.0",
-  "description": "Measure and grow AI search visibility across ChatGPT, Perplexity, Gemini, and Google AI Overviews with GA4 AI traffic, citation gaps, Search Console crossover, and technical GEO readiness.",
+  "description": "Hosted AI SEO, GEO visibility & Social Media MCP server for ChatGPT, Perplexity, Gemini, and Google AI Overviews: track AI citations, GA4 AI traffic, llms.txt technical audits, and auto post to 28+ platforms.",
   "author": {
     "name": "ShowInAI",
     "email": "support@showinai.com",
@@ -11,13 +11,16 @@
   "repository": "https://github.com/showinai/showinai-agent-skills",
   "license": "MIT",
   "keywords": [
+    "seo-mcp-server",
+    "social-media-mcp",
+    "ai-search-visibility",
     "geo",
-    "ai-search",
-    "seo",
+    "ai-seo",
     "ga4",
     "gsc",
     "citations",
     "llms-txt",
+    "auto-post",
     "mcp"
   ],
   "mcpServers": "./.mcp.json"
