@@ -2,7 +2,7 @@
 
 Official zero-script agent skills and Hosted **SEO & Social Media Model Context Protocol (MCP) Server** from [ShowInAI](https://www.showinai.com/) for **ChatGPT Plugins**, **Claude Connectors**, **Claude Code**, **Codex**, **Cursor**, **OpenClaw**, and **Antigravity**.
 
-Measure real **AI search visibility** and **AI brand monitoring** across **ChatGPT, Perplexity, Gemini, and Google AI Overviews**, uncover third-party citation gaps, verify de-polluted GA4 AI referral traffic, audit `llms.txt` and technical GEO health, and auto post citation-ready content across 28+ social and blog channels directly inside your AI agent workflow.
+Measure real **AI search visibility** and **AI brand monitoring** across **ChatGPT, Perplexity, Gemini, and Google AI Overviews**, uncover third-party citation gaps, verify de-polluted GA4 AI referral traffic, audit `llms.txt` and technical GEO health, and auto post citation-ready content across 25+ social and blog channels directly inside your AI agent workflow.
 
 ## Hosted MCP Endpoint
 

@@ -20,9 +20,9 @@ Verify that AI search crawlers can access, parse, and cite your site without `40
 
 1. When connected, call `query_technical_and_bot_health` with `site_id` (optional `path_filter` to focus on a single URL path; default `limit: 40`).
 2. Review `completeness`, `readiness_score` (0–100 technical GEO health score), `monitoring_coverage_score` (connected data-source coverage), `scanned_pages`, `total_findings_count`, `issues_grouped_count`, mutually-exclusive `severity_counts` (`critical`, `high`, `medium`, `low`, `total`), `last_scan_at`, `crawl_infrastructure`, `readiness_ladder` (`L1`–`L5`), `audit_profiles`, `issues` (paginated via `next_cursor`, `pagination_scope: "issues"`), and `ai_bot_crawls`:
-   - Inspect `crawl_infrastructure` (`ai_bots_robots_matrix` across `OAI-SearchBot`, `GPTBot`, `ChatGPT-User`, `PerplexityBot`, `ClaudeBot`, `Claude-SearchBot`, `Google-Extended`, `robots_txt_present`, `llms_txt_ok`, and `sameas_dead_links_count`), the 5-rung `readiness_ladder`, and the 7-dimension `audit_profiles` breakdown.
-   - Group `issues` by severity (`blocking`/`high` first), citing exact `affected_paths` and the concrete `fix` guidance for each rule.
+   - Inspect `crawl_infrastructure` (`ai_bots_robots_matrix` across `OAI-SearchBot`, `GPTBot`, `ChatGPT-User`, `PerplexityBot`, `ClaudeBot`, `Claude-SearchBot`, `Google-Extended`, `robots_txt_present`, `llms_txt_ok`, and `sameas_dead_links_count`), the 5-rung `readiness_ladder`, and the executed `audit_profiles` list.
+   - Group `issues` by severity (`critical`/`blocking`/`high` first), citing exact `affected_paths` and the concrete `fix` guidance for each rule.
    - Report verified AI bot crawl statuses honestly from `ai_bot_crawls` (`cloudflare` with `by_crawler`/`daily_trend`, or `wordpress_connector_verified_cidr`); if neither is connected, state that explicitly.
 3. With user confirmation, apply deterministic fixes to local config and templates (such as `robots.txt`, `/llms.txt`, and structured data).
-4. **Optional Re-Verification (`0 Credits`)**:
+4. **Optional Re-Verification (`0 Credits` on paid plans; `10 Free Self-Hosted Credits` on Free Verified)**:
    - After changes are deployed, ask the user before calling `trigger_technical_readiness_scan` (with a unique `idempotency_key`). Report the queued `task_id` and `max_pages` immediately without blocking.

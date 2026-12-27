@@ -38,7 +38,7 @@ Before modifying files, present a concise diff plan and confirm with the user:
 4. **Sync `/llms.txt`**:
    - Create or update the site's static `/llms.txt` using clean Markdown sections linking canonical documentation, product, pricing, and FAQ URLs (excluding `noindex`, auth, and internal routes).
 
-## 3. Post-Deploy Live Verification (`0 Credits`)
+## 3. Post-Deploy Live Verification (`0 Credits` on Paid Plans; `10 Free Credits` on Free Verified)
 
-- Once deployed, offer to run `trigger_technical_readiness_scan` (`0 credits`) and inspect completion via `get_audit_status` to verify crawlability, structured data, and `/llms.txt` live.
+- Once deployed, offer to run `trigger_technical_readiness_scan` (`0 credits` on paid plans; `10 free self-hosted credits` on Free Verified) and inspect completion via `get_audit_status` to verify crawlability, structured data, and `/llms.txt` live.
 - If the user wants to track a new buyer question afterward, offer `add_tracked_prompt` (`0 credits`, queued for the next scheduled cycle).
